@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 36" width="112" height="36" role="img" aria-label="Redis">
+  <g transform="translate(3, 5)">
+    <polygon points="14,15 26,20 14,25 2,20" fill="#A41E11"/>
+    <polygon points="14,9 26,14 14,19 2,14" fill="#DC382D"/>
+    <polygon points="14,3 26,8 14,13 2,8" fill="#FF5A4E"/>
+  </g>
+  <text x="35" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Redis</text>
+</svg>

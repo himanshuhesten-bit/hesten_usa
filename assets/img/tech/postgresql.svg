@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 36" width="158" height="36" role="img" aria-label="PostgreSQL">
+  <g transform="translate(3, 4)">
+    <ellipse cx="14" cy="12" rx="11" ry="9.5" fill="#336791"/>
+    <circle cx="10.5" cy="10.5" r="1.4" fill="#ffffff"/>
+    <circle cx="17.5" cy="10.5" r="1.4" fill="#ffffff"/>
+    <path d="M12 16v8a2 2 0 0 0 4 0v-8" fill="none" stroke="#336791" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="35" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">PostgreSQL</text>
+</svg>

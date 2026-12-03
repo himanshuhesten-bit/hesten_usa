@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 36" width="132" height="36" role="img" aria-label="Semrush">
+  <g transform="translate(3, 5)">
+    <path d="M14 2C7.8 2 2.8 6.8 2.8 12.8c0 6.1 5 11.2 11.2 11.2 4.6 0 8.8-2.8 10.5-7l-4.4-1.7a6.6 6.6 0 0 1-6.1 4.1 6.7 6.7 0 0 1-6.7-6.6 6.7 6.7 0 0 1 6.7-6.6c2.8 0 5.3 1.7 6.3 4.3h4.6C23.5 5.4 19.2 2 14 2Z" fill="#FF642D"/>
+    <circle cx="14" cy="12.8" r="3" fill="#FF642D"/>
+  </g>
+  <text x="34" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Semrush</text>
+</svg>

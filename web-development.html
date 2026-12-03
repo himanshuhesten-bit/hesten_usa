@@ -25,13 +25,15 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Urbanist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="preload" href="assets/fonts/Gambarino-Regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="icon" type="image/png" href="assets/img/brand/hesten-logo.png">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/global.css?v=1.2">
-  <link rel="stylesheet" href="assets/css/style.css?v=4.9">
-  <link rel="stylesheet" href="assets/css/services.css?v=6.2">
-  <link rel="stylesheet" href="assets/css/service-pages.css?v=4.6">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/global.css?v=1.4">
+  <link rel="stylesheet" href="assets/css/style.css?v=5.6">
+  <link rel="stylesheet" href="assets/css/services.css?v=6.3">
+  <link rel="stylesheet" href="assets/css/service-pages.css?v=5.2">
+
   <script type="application/ld+json">
   {
    "@context": "https://schema.org",
@@ -158,58 +160,42 @@
      "mainEntity": [
       {
        "@type": "Question",
-       "name": "How much does web development cost in the USA?",
+       "name": "How much does custom web development cost in the U.S.?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cost depends on the number of pages, custom features and integrations. We give a fixed written quote after a free consultation, so you know the price before work starts."
+        "text": "Pricing depends on the website\u2019s functionality, integrations, and content migration needs. Features such as online payments, customer portals, or booking systems affect the scope. Request a quote in USD that itemizes development, testing, launch, and support."
        }
       },
       {
        "@type": "Question",
-       "name": "How long does it take to build a website?",
+       "name": "How long does it take to build a business website?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A typical business website takes a few weeks. Online stores and web applications take longer. We confirm the timeline in writing before we begin."
+        "text": "The schedule depends on the number of pages, features, and integrations. Having your content ready and assigning one person to approve changes can keep the project moving. A project timeline should show when development, testing, and launch are scheduled."
        }
       },
       {
        "@type": "Question",
-       "name": "Should I use WordPress or a custom build?",
+       "name": "Can you integrate my website with a CRM or booking system?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "WordPress suits many business sites because it is flexible and easy to update. A custom build suits sites with complex features or unusual workflows. We recommend the option that fits your goals and budget."
+        "text": "Yes, when your platform offers a compatible connector or API. An integration can send form submissions to your CRM or let visitors book directly from your site. Share the tools you already use and the information you want to sync."
        }
       },
       {
        "@type": "Question",
-       "name": "Can you build an online store that takes US payments?",
+       "name": "Can you rebuild my website without losing Google rankings?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We build stores that work with payment providers such as Stripe, PayPal and Square, with US tax and shipping options set up to suit your business."
+        "text": "A migration plan can reduce the risk of ranking drops during a rebuild. Preserve important content and set up redirects for any URLs that change. After launch, monitor indexing, traffic, and errors in Google Search Console."
        }
       },
       {
        "@type": "Question",
-       "name": "Will my website be accessible?",
+       "name": "Can my team update the website after launch?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We build with WCAG accessibility guidelines in mind, including clear structure, keyboard use and readable contrast. We can review an existing site and list what needs fixing."
-       }
-      },
-      {
-       "@type": "Question",
-       "name": "Who owns my website and code?",
-       "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "You do. Once the final invoice is paid, you own your website, content and custom code, and we hand over all logins."
-       }
-      },
-      {
-       "@type": "Question",
-       "name": "Do you offer maintenance after launch?",
-       "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We offer optional maintenance, security updates, backups and ongoing improvements."
+        "text": "Yes. A content management system can let your team update pages, images, and blog posts. Editing permissions can give different team members access to the areas they manage. Agree on what your team needs to edit before development begins."
        }
       }
      ]
@@ -222,7 +208,7 @@
 <body>
   <header class="site-header">
     <nav class="site-nav" aria-label="Main navigation">
-      <a class="brand" href="index.html#home"><img src="assets/images/logo/hesten logo.png" alt="Hesten Solutions"></a>
+      <a class="brand" href="index.html#home"><img src="assets/img/brand/hesten-logo.png" alt="Hesten Solutions"></a>
       <button class="mobile-menu-toggle" type="button" aria-controls="mainNav" aria-expanded="false"
         aria-label="Toggle navigation"><span>☰</span></button>
       <div class="navbar-collapse" id="mainNav">
@@ -262,7 +248,8 @@
                 </svg><span>Software Development</span></a>
             </div>
           </div>
-          <a class="nav-link" href="#contact">Contact</a>
+          <a class="nav-link" href="portfolio.html">Portfolio</a>
+          <a class="nav-link" href="contact.html">Contact</a>
         </div>
         <a href="#contact" class="button-link"><span>Book a call</span><span class="button-icon"><i
               class="bi bi-arrow-up-right"></i></span></a>
@@ -271,142 +258,44 @@
   </header>
 
   <main>
-    <!-- Section 1: Bespoke Editorial Web Engineering Hero & Bento Showcase -->
-    <section class="dm-hero-editorial" id="wd-hero">
-      <div class="dm-hero-bg-grid" aria-hidden="true"></div>
-      <div class="dm-hero-bg-glow" aria-hidden="true"></div>
-
-      <div class="container px-3 px-md-4 dm-hero-container">
-        <div class="dm-hero-grid">
-          <!-- Left Column: Editorial Headline, Value Prop, CTAs & Guarantees -->
-          <div class="dm-hero-copy">
-            <h1 class="dm-hero-title">
-              Web Development Services For US Businesses Built For
-              <span class="dm-hero-highlight">Clean, Fast Scale</span><span class="hero-dot">.</span>
-            </h1>
-
-            <p class="dm-hero-desc">
-              Hesten Solutions develops custom websites, online stores and web apps for US businesses. Fast, secure,
-              mobile-friendly code with clean architecture and fixed written quotes before work begins.
-            </p>
-
-            <div class="dm-hero-actions">
-              <a href="#contact" class="dm-btn-primary">
-                <span>Get a free consultation</span>
-                <span class="dm-btn-arrow"><i class="bi bi-arrow-up-right"></i></span>
-              </a>
-              <a href="#capabilities" class="dm-btn-secondary">
-                <span>Explore Web Solutions</span>
-                <i class="bi bi-arrow-down"></i>
-              </a>
-            </div>
-
-            <div class="dm-hero-trust-bar">
-              <div class="dm-trust-chip">
-                <i class="bi bi-check-circle-fill"></i>
-                <span>WordPress &amp; Custom Code</span>
-              </div>
-              <div class="dm-trust-chip">
-                <i class="bi bi-check-circle-fill"></i>
-                <span>WCAG Accessible &bull; Mobile-First</span>
-              </div>
-              <div class="dm-trust-chip">
-                <i class="bi bi-check-circle-fill"></i>
-                <span>Fixed Written Quotes</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right Column: Asymmetric Web Engineering Bento Grid -->
-          <div class="dm-hero-bento">
-            <!-- Main Editorial Photo Card -->
-            <div class="dm-bento-photo-card">
-              <img src="assets/images/banner/wedevelopment.webp"
-                alt="Custom business websites, online stores and web apps built for US companies" class="dm-bento-photo"
-                loading="eager">
-              <div class="dm-bento-photo-scrim"></div>
-              <div class="dm-bento-photo-caption">
-                <span class="dm-bento-tag"><i class="bi bi-code-slash"></i> USA Web Delivery</span>
-                <p>Custom websites, online stores &amp; web apps built to perform.</p>
-              </div>
-            </div>
-
-            <!-- Dark Glass Telemetry Card -->
-            <div class="dm-bento-dark-card">
-              <div class="dm-bento-dark-top">
-                <div>
-                  <span class="dm-bento-eyebrow">Clean Code &amp; Security</span>
-                  <div class="dm-bento-metric-row">
-                    <strong>WCAG</strong>
-                    <span class="dm-metric-badge"><i class="bi bi-lightning-charge-fill"></i> Fast Loads</span>
-                  </div>
-                </div>
-                <span class="dm-live-dot" title="Zero Downtime Deploys"><span></span>Hardened</span>
-              </div>
-
-              <svg class="dm-bento-sparkline" viewBox="0 0 240 54" fill="none" aria-hidden="true">
-                <defs>
-                  <linearGradient id="wdSparkFill" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
-                    <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
-                  </linearGradient>
-                </defs>
-                <path d="M0 44 C32 42, 48 30, 82 32 C114 34, 134 18, 168 20 C196 22, 216 8, 240 6 L240 54 L0 54 Z"
-                  fill="url(#wdSparkFill)" />
-                <path d="M0 44 C32 42, 48 30, 82 32 C114 34, 134 18, 168 20 C196 22, 216 8, 240 6" stroke="#38bdf8"
-                  stroke-width="2.5" stroke-linecap="round" />
-                <circle cx="240" cy="6" r="4" fill="#34d399" />
-              </svg>
-
-              <div class="dm-bento-channels">
-                <span><i class="bi bi-wordpress"></i> WordPress</span>
-                <span><i class="bi bi-braces"></i> Custom</span>
-                <span><i class="bi bi-shop"></i> US Stores</span>
-              </div>
-            </div>
-
-            <!-- High-Contrast Stat Tiles -->
-            <div class="dm-bento-stat-tile dm-bento-stat-accent">
-              <span class="dm-tile-label">US Payments</span>
-              <div class="dm-tile-num">3+</div>
-              <span class="dm-tile-delta"><i class="bi bi-credit-card-2-front"></i> Stripe, PayPal &amp; Square</span>
-            </div>
-
-            <div class="dm-bento-stat-tile dm-bento-stat-light">
-              <span class="dm-tile-label">Code Ownership</span>
-              <div class="dm-tile-num">100%</div>
-              <span class="dm-tile-delta">Site, code &amp; logins yours</span>
-            </div>
-          </div>
-        </div>
+    <!-- Section 1: Web Development Breadcrumb Split Hero -->
+    <section class="sp-impact-hero" id="wd-hero">
+      <div class="sp-impact-bg">
+        <img src="assets/img/banner/wedevelopment.webp"
+          alt="Custom business websites, online stores and web apps built for US companies" class="sp-impact-bg-img"
+          loading="eager">
+        <div class="sp-impact-darkfilm"></div>
       </div>
 
-      <!-- Integrated Bottom Marquee Strip -->
-      <div class="dm-hero-included-bar" aria-label="Included web development capabilities">
-        <div class="container px-3 px-md-4">
-          <div class="dm-hero-included">
-            <span class="dm-included-kicker">What We Build</span>
-            <div class="dm-marquee-viewport">
-              <div class="dm-marquee-track">
-                <div class="dm-marquee-group">
-                  <span>Custom Business Websites</span>
-                  <span>E-Commerce Development</span>
-                  <span>Web Apps &amp; Portals</span>
-                  <span>Integrations &amp; Maintenance</span>
-                  <span>WordPress &amp; Custom Builds</span>
-                  <span>WCAG Accessibility</span>
-                </div>
-                <div class="dm-marquee-group" aria-hidden="true">
-                  <span>Custom Business Websites</span>
-                  <span>E-Commerce Development</span>
-                  <span>Web Apps &amp; Portals</span>
-                  <span>Integrations &amp; Maintenance</span>
-                  <span>WordPress &amp; Custom Builds</span>
-                  <span>WCAG Accessibility</span>
-                </div>
-              </div>
-            </div>
-          </div>
+      <div class="container px-3 px-md-4 sp-impact-container">
+        <div class="sp-impact-content">
+          <nav class="sp-impact-pill" aria-label="Breadcrumb">
+            <span class="pill-dash"></span>
+            <a href="index.html" class="impact-bc-link">Home</a>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-linejoin="round" class="impact-bc-sep" aria-hidden="true">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+            <a href="service.html" class="impact-bc-link">Services</a>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-linejoin="round" class="impact-bc-sep" aria-hidden="true">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+            <span class="impact-bc-current" aria-current="page">Web Development</span>
+          </nav>
+
+          <h1 class="sp-impact-title">
+            Web Development Services For US Businesses Built For Clean, Fast
+            <span class="impact-word">Scale<svg class="impact-underline" viewBox="0 0 180 18" fill="none"
+                aria-hidden="true">
+                <path d="M3 13 C 48 4, 122 3, 177 8" stroke="#c81e24" stroke-width="4.2" stroke-linecap="round" />
+              </svg></span>
+          </h1>
+
+          <p class="sp-impact-desc">
+            Hesten Solutions develops custom websites, online stores and web apps for US businesses. Fast, secure,
+            mobile-friendly code with clean architecture and fixed written quotes before work begins.
+          </p>
         </div>
       </div>
     </section>
@@ -421,7 +310,7 @@
               <span class="section-name">What is web development?</span>
             </div>
 
-            <h2 class="dm-overview-title">Websites And Applications Built To Work Reliably</h2>
+            <h2 class="dm-overview-title">A Solid Technical Foundation For Your Website</h2>
 
             <div class="dm-overview-callout">
               Web development is the building of the code and systems that make a website or web application work:
@@ -431,36 +320,34 @@
             </div>
 
             <p class="dm-overview-p">
-              Whether WordPress fits your site because it is flexible and easy to update, or your business needs a
-              custom
-              build for complex features and unusual workflows, we recommend the option that fits your goals and budget.
+              A good website is more than a nice design. It has to load quickly, work on every device, stay secure and
+              be easy for your team to update. We build with those goals first.
             </p>
 
             <div class="dm-overview-checks">
               <div class="dm-overview-check-item">
                 <span class="dm-check-icon" aria-hidden="true"><i class="bi bi-check-circle"></i></span>
                 <div>
-                  <h3>WordPress Or Custom Builds Tailored To Your Needs</h3>
-                  <p>We advise openly on when a flexible CMS works best versus custom-coded applications and
-                    portals—never forcing unnecessary complexity.</p>
+                  <h3>Fast and mobile-friendly</h3>
+                  <p>Optimised images, clean code and sensible hosting so pages load quickly and score well on
+                    Google&rsquo;s Core Web Vitals.</p>
                 </div>
               </div>
 
               <div class="dm-overview-check-item">
                 <span class="dm-check-icon" aria-hidden="true"><i class="bi bi-check-circle"></i></span>
                 <div>
-                  <h3>US Payments &amp; WCAG Accessibility Built In</h3>
-                  <p>Online stores supporting Stripe, PayPal and Square with US tax and shipping, alongside clear
-                    structure, keyboard navigation and readable contrast.</p>
+                  <h3>Secure by default</h3>
+                  <p>HTTPS, regular updates, backups and safe handling of forms and payments to protect you and your
+                    customers.</p>
                 </div>
               </div>
 
               <div class="dm-overview-check-item">
                 <span class="dm-check-icon" aria-hidden="true"><i class="bi bi-check-circle"></i></span>
                 <div>
-                  <h3>Full Ownership &amp; Optional Post-Launch Care</h3>
-                  <p>Once the final invoice is paid, you own your website, content and custom code with all logins
-                    handed over—plus optional maintenance and backups.</p>
+                  <h3>Easy for your team to manage</h3>
+                  <p>A content system you can update yourself, with training and documentation at handover.</p>
                 </div>
               </div>
             </div>
@@ -468,7 +355,7 @@
 
           <div class="dm-overview-visual">
             <div class="dm-diagram-card">
-              <img src="assets/images/banner/web.webp" alt="Custom web application architecture and code engineering"
+              <img src="assets/img/banner/web.webp" alt="Custom web application architecture and code engineering"
                 class="dm-diagram-img" loading="lazy">
             </div>
           </div>
@@ -484,6 +371,7 @@
             <span class="section-name-dot"></span>
             <span class="section-name">At a glance</span>
           </div>
+          <h2 class="dm-glance-title">Web Development services in the USA: key facts</h2>
         </div>
 
         <div class="dm-glance-table">
@@ -492,25 +380,25 @@
               <span class="dm-glance-icon" aria-hidden="true"><i class="bi bi-layers-fill"></i></span>
               <span>Service</span>
             </div>
-            <div class="dm-glance-value">Custom business websites, e-commerce development, web applications and portals,
-              integrations and maintenance</div>
+            <div class="dm-glance-value">Custom websites, e-commerce, web applications, portals, integrations and
+              maintenance</div>
             <div class="dm-glance-float-card" aria-hidden="true">
               <span class="dm-float-kicker">Core Scope</span>
-              <strong>4 Offerings</strong>
+              <strong>Custom &amp; Web</strong>
               <span class="dm-float-sub">Sites &middot; Stores &middot; Apps</span>
             </div>
           </div>
           <div class="dm-glance-row">
             <div class="dm-glance-label">
-              <span class="dm-glance-icon" aria-hidden="true"><i class="bi bi-braces-asterisk"></i></span>
-              <span>Platforms</span>
+              <span class="dm-glance-icon" aria-hidden="true"><i class="bi bi-briefcase-fill"></i></span>
+              <span>Best for</span>
             </div>
-            <div class="dm-glance-value">WordPress for flexible updates, or custom-coded builds for complex features and
-              workflows</div>
+            <div class="dm-glance-value">Businesses replacing an outdated site, launching an online store or needing
+              a custom web application</div>
             <div class="dm-glance-float-card" aria-hidden="true">
-              <span class="dm-float-kicker">Right Fit</span>
-              <strong>WP &amp; Custom</strong>
-              <span class="dm-float-sub">Goal-Aligned Code</span>
+              <span class="dm-float-kicker">Ideal Fit</span>
+              <strong>Growth Focus</strong>
+              <span class="dm-float-sub">Sites &middot; E-Com &middot; Apps</span>
             </div>
           </div>
           <div class="dm-glance-row">
@@ -518,8 +406,8 @@
               <span class="dm-glance-icon" aria-hidden="true"><i class="bi bi-clock-fill"></i></span>
               <span>Typical timeline</span>
             </div>
-            <div class="dm-glance-value">A typical business website takes a few weeks; online stores and web apps take
-              longer — confirmed in writing before we begin</div>
+            <div class="dm-glance-value">A standard business website usually takes a few weeks; stores and web apps
+              take longer. We confirm the timeline in writing</div>
             <div class="dm-glance-float-card" aria-hidden="true">
               <span class="dm-float-kicker">Schedule</span>
               <strong>Few Weeks+</strong>
@@ -531,25 +419,23 @@
               <span class="dm-glance-icon" aria-hidden="true"><i class="bi bi-tag-fill"></i></span>
               <span>Pricing</span>
             </div>
-            <div class="dm-glance-value">Fixed written quote after a free consultation, scoped by pages, custom features
-              and integrations</div>
+            <div class="dm-glance-value">Fixed written quote after a free consultation</div>
             <div class="dm-glance-float-card" aria-hidden="true">
               <span class="dm-float-kicker">Transparent</span>
               <strong>Fixed Quote</strong>
-              <span class="dm-float-sub">Know Price First</span>
+              <span class="dm-float-sub">Free Consultation</span>
             </div>
           </div>
           <div class="dm-glance-row">
             <div class="dm-glance-label">
-              <span class="dm-glance-icon" aria-hidden="true"><i class="bi bi-credit-card-fill"></i></span>
-              <span>Payments &amp; access</span>
+              <span class="dm-glance-icon" aria-hidden="true"><i class="bi bi-geo-alt-fill"></i></span>
+              <span>Service area</span>
             </div>
-            <div class="dm-glance-value">US online stores with Stripe, PayPal and Square (US tax &amp; shipping), built
-              to WCAG accessibility guidelines</div>
+            <div class="dm-glance-value">United States, delivered remotely by video call, phone and email</div>
             <div class="dm-glance-float-card" aria-hidden="true">
-              <span class="dm-float-kicker">US Storefronts</span>
-              <strong>Pay &amp; WCAG</strong>
-              <span class="dm-float-sub">Stripe &middot; PayPal &middot; Square</span>
+              <span class="dm-float-kicker">US Coverage</span>
+              <strong>50 States</strong>
+              <span class="dm-float-sub">Remote Delivery</span>
             </div>
           </div>
           <div class="dm-glance-row">
@@ -557,12 +443,12 @@
               <span class="dm-glance-icon" aria-hidden="true"><i class="bi bi-shield-fill-check"></i></span>
               <span>Ownership</span>
             </div>
-            <div class="dm-glance-value">Once the final invoice is paid, you own your website, content and custom code,
-              and we hand over all logins</div>
+            <div class="dm-glance-value">You own your website, content, designs and custom code once the final invoice
+              is paid</div>
             <div class="dm-glance-float-card" aria-hidden="true">
               <span class="dm-float-kicker">Your Assets</span>
               <strong>100% Owned</strong>
-              <span class="dm-float-sub">All Logins Handed Over</span>
+              <span class="dm-float-sub">Code &amp; Designs</span>
             </div>
           </div>
           <div class="dm-glance-row">
@@ -570,8 +456,7 @@
               <span class="dm-glance-icon" aria-hidden="true"><i class="bi bi-calendar-check-fill"></i></span>
               <span>Last updated</span>
             </div>
-            <div class="dm-glance-value">November 19, 2026 &mdash; optional ongoing maintenance, security updates and
-              backups available post-launch</div>
+            <div class="dm-glance-value">November 19, 2026</div>
             <div class="dm-glance-float-card" aria-hidden="true">
               <span class="dm-float-kicker">Verified Info</span>
               <strong>Nov 2026</strong>
@@ -591,8 +476,6 @@
             <span class="section-name">Services</span>
           </div>
           <h2 class="sp-section-title">Web Development Services We Provide</h2>
-          <p class="sp-section-desc">Custom websites, US online stores, interactive web apps and ongoing technical care
-            engineered for security and speed.</p>
         </div>
 
         <div class="blog-slider-outer">
@@ -601,17 +484,17 @@
               <!-- Slide 1: Custom business websites -->
               <div class="blog-slider__item swiper-slide swiper-slide-active">
                 <div class="blog-slider__img">
-                  <img src="assets/images/banner/wedevelopment.webp" alt="Custom business websites">
+                  <img src="assets/img/banner/wedevelopment.webp" alt="Custom business websites">
                 </div>
                 <div class="blog-slider__content">
                   <span class="blog-slider__code">01 &middot; Business Presence</span>
-                  <div class="blog-slider__title">Custom Business Websites</div>
+                  <div class="blog-slider__title">Custom business websites</div>
                   <div class="blog-slider__text">
-                    Fast, mobile-friendly websites built on WordPress when easy updates matter or custom-coded for
-                    unique workflows—engineered with clean structure, readable contrast and strong security.
+                    Responsive websites built on WordPress or custom code, planned around your pages, services and the
+                    way customers search.
                   </div>
                   <div class="blog-slider__actions">
-                    <a href="#contact" class="blog-slider__button">Scope Business Website</a>
+                    <a href="#contact" class="blog-slider__button">Start a web project</a>
                     <div class="blog-slider__nav">
                       <button type="button" class="slider-nav-btn slider-prev-btn" aria-label="Previous capability">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -633,17 +516,17 @@
               <!-- Slide 2: E-commerce development -->
               <div class="blog-slider__item swiper-slide">
                 <div class="blog-slider__img">
-                  <img src="assets/images/banner/websitedev.webp" alt="E-commerce development for US payments">
+                  <img src="assets/img/banner/ecommerce.webp" alt="E-commerce development for US payments">
                 </div>
                 <div class="blog-slider__content">
                   <span class="blog-slider__code">02 &middot; Online Stores</span>
-                  <div class="blog-slider__title">E-Commerce Development</div>
+                  <div class="blog-slider__title">E-commerce development</div>
                   <div class="blog-slider__text">
-                    Online stores configured for Stripe, PayPal and Square payments, with US tax calculations, shipping
-                    options and streamlined mobile checkouts tailored to your catalog.
+                    Online stores with product catalogues, US-friendly checkout and payment options such as Stripe,
+                    PayPal and Square.
                   </div>
                   <div class="blog-slider__actions">
-                    <a href="#contact" class="blog-slider__button">Build Online Store</a>
+                    <a href="#contact" class="blog-slider__button">Plan my store</a>
                     <div class="blog-slider__nav">
                       <button type="button" class="slider-nav-btn slider-prev-btn" aria-label="Previous capability">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -665,17 +548,16 @@
               <!-- Slide 3: Web applications and portals -->
               <div class="blog-slider__item swiper-slide">
                 <div class="blog-slider__img">
-                  <img src="assets/images/services/service_transformation.avif" alt="Web applications and portals">
+                  <img src="assets/img/banner/portaldashboard.webp" alt="Web applications and portals">
                 </div>
                 <div class="blog-slider__content">
                   <span class="blog-slider__code">03 &middot; Interactive Systems</span>
-                  <div class="blog-slider__title">Web Applications And Portals</div>
+                  <div class="blog-slider__title">Web applications and portals</div>
                   <div class="blog-slider__text">
-                    Custom web apps and secure portals powered by structured back-end logic, relational databases and
-                    role-based workflows when off-the-shelf templates fall short.
+                    Customer portals, booking systems, dashboards and member areas built around your workflow.
                   </div>
                   <div class="blog-slider__actions">
-                    <a href="#contact" class="blog-slider__button">Scope Web Application</a>
+                    <a href="#contact" class="blog-slider__button">Plan my web app</a>
                     <div class="blog-slider__nav">
                       <button type="button" class="slider-nav-btn slider-prev-btn" aria-label="Previous capability">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -697,17 +579,17 @@
               <!-- Slide 4: Integrations and maintenance -->
               <div class="blog-slider__item swiper-slide">
                 <div class="blog-slider__img">
-                  <img src="assets/images/banner/software-ezremove.webp" alt="Integrations and maintenance">
+                  <img src="assets/img/banner/maintenance.webp" alt="Integrations and maintenance">
                 </div>
                 <div class="blog-slider__content">
                   <span class="blog-slider__code">04 &middot; Systems &amp; Ongoing Care</span>
-                  <div class="blog-slider__title">Integrations And Maintenance</div>
+                  <div class="blog-slider__title">Integrations and maintenance</div>
                   <div class="blog-slider__text">
-                    Clean CRM, payment and hosting integrations connected to your existing systems, plus optional
-                    post-launch maintenance, security updates, backups and ongoing improvements.
+                    Connections to your CRM, accounting, email and shipping tools, plus optional updates, backups and
+                    security monitoring.
                   </div>
                   <div class="blog-slider__actions">
-                    <a href="#contact" class="blog-slider__button">Plan Integrations &amp; Care</a>
+                    <a href="#contact" class="blog-slider__button">Talk to a developer</a>
                     <div class="blog-slider__nav">
                       <button type="button" class="slider-nav-btn slider-prev-btn" aria-label="Previous capability">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -746,9 +628,8 @@
             <span class="usm-eyebrow-dot"></span>
             <span>For US businesses</span>
           </div>
-          <h2 class="usm-title">Built For US Accessibility, Payments And Privacy</h2>
-          <p class="usm-desc">Practical engineering around US standards and rules, paired with a straightforward
-            four-step process you approve before work begins.</p>
+          <h2 class="usm-title">Web development built for US businesses</h2>
+          <p class="usm-desc">Your site has to meet US customer expectations and the rules they come with.</p>
         </div>
 
         <!-- Above 3 Flip Cards -->
@@ -1077,87 +958,69 @@
         <div class="dm-faq-header">
           <div class="section-name-wrap">
             <span class="section-name-dot"></span>
-            <span class="section-name">Frequently Asked Questions</span>
+            <span class="section-name">FAQ</span>
           </div>
-          <h2 class="sp-section-title">Web Development Answers In Plain English</h2>
-          <p class="sp-section-desc">Clear answers on US pricing, timelines, WordPress vs custom builds, payments,
-            accessibility and code ownership.</p>
+          <h2 class="sp-section-title">Frequently Asked Questions</h2>
         </div>
 
         <div class="dm-faq-list">
           <details class="dm-faq-item" open>
             <summary class="dm-faq-question">
-              <span>How much does web development cost in the USA?</span>
+              <span>How much does custom web development cost in the U.S.?</span>
               <span class="dm-faq-toggle-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
             </summary>
             <div class="dm-faq-answer">
-              Cost depends on the number of pages, custom features and integrations. We give a fixed written quote after
-              a free consultation, so you know the price before work starts.
+              Pricing depends on the website&rsquo;s functionality, integrations, and content migration needs. Features
+              such as online payments, customer portals, or booking systems affect the scope. Request a quote in USD
+              that itemizes development, testing, launch, and support.
             </div>
           </details>
 
           <details class="dm-faq-item">
             <summary class="dm-faq-question">
-              <span>How long does it take to build a website?</span>
+              <span>How long does it take to build a business website?</span>
               <span class="dm-faq-toggle-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
             </summary>
             <div class="dm-faq-answer">
-              A typical business website takes a few weeks. Online stores and web applications take longer. We confirm
-              the timeline in writing before we begin.
+              The schedule depends on the number of pages, features, and integrations. Having your content ready and
+              assigning one person to approve changes can keep the project moving. A project timeline should show when
+              development, testing, and launch are scheduled.
             </div>
           </details>
 
           <details class="dm-faq-item">
             <summary class="dm-faq-question">
-              <span>Should I use WordPress or a custom build?</span>
+              <span>Can you integrate my website with a CRM or booking system?</span>
               <span class="dm-faq-toggle-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
             </summary>
             <div class="dm-faq-answer">
-              WordPress suits many business sites because it is flexible and easy to update. A custom build suits sites
-              with complex features or unusual workflows. We recommend the option that fits your goals and budget.
+              Yes, when your platform offers a compatible connector or API. An integration can send form submissions to
+              your CRM or let visitors book directly from your site. Share the tools you already use and the information
+              you want to sync.
             </div>
           </details>
 
           <details class="dm-faq-item">
             <summary class="dm-faq-question">
-              <span>Can you build an online store that takes US payments?</span>
+              <span>Can you rebuild my website without losing Google rankings?</span>
               <span class="dm-faq-toggle-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
             </summary>
             <div class="dm-faq-answer">
-              Yes. We build stores that work with payment providers such as Stripe, PayPal and Square, with US tax and
-              shipping options set up to suit your business.
+              A migration plan can reduce the risk of ranking drops during a rebuild. Preserve important content and set
+              up redirects for any URLs that change. After launch, monitor indexing, traffic, and errors in Google
+              Search Console.
             </div>
           </details>
 
           <details class="dm-faq-item">
             <summary class="dm-faq-question">
-              <span>Will my website be accessible?</span>
+              <span>Can my team update the website after launch?</span>
               <span class="dm-faq-toggle-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
             </summary>
             <div class="dm-faq-answer">
-              We build with WCAG accessibility guidelines in mind, including clear structure, keyboard use and readable
-              contrast. We can review an existing site and list what needs fixing.
-            </div>
-          </details>
-
-          <details class="dm-faq-item">
-            <summary class="dm-faq-question">
-              <span>Who owns my website and code?</span>
-              <span class="dm-faq-toggle-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
-            </summary>
-            <div class="dm-faq-answer">
-              You do. Once the final invoice is paid, you own your website, content and custom code, and we hand over
-              all logins.
-            </div>
-          </details>
-
-          <details class="dm-faq-item">
-            <summary class="dm-faq-question">
-              <span>Do you offer maintenance after launch?</span>
-              <span class="dm-faq-toggle-icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
-            </summary>
-            <div class="dm-faq-answer">
-              Yes. We offer optional maintenance, security updates, backups and ongoing improvements.
+              Yes. A content management system can let your team update pages, images, and blog posts. Editing
+              permissions can give different team members access to the areas they manage. Agree on what your team needs
+              to edit before development begins.
             </div>
           </details>
         </div>
@@ -1199,8 +1062,7 @@
           </div>
 
           <div class="free-review-form-wrap">
-            <form class="free-review-form" id="consultationForm" action="#" method="POST"
-              onsubmit="event.preventDefault(); alert('Thank you! Your request for web development scoping has been received. We will get back to you within one business day.'); this.reset();">
+            <form class="free-review-form" id="consultationForm" action="#" method="POST">
               <div class="review-form-group">
                 <label for="reviewName" class="review-form-label">Name</label>
                 <input type="text" id="reviewName" name="name" class="review-form-input" required autocomplete="name">
@@ -1257,7 +1119,7 @@
   <!-- Twilight Desert Stars Footer -->
   <footer class="footer" id="footer">
     <div class="footer-wrap footer-visual">
-      <img class="footer-bg-image" src="assets/images/banner/footer.webp"
+      <img class="footer-bg-image" src="assets/img/banner/footer.webp"
         alt="Twilight desert dunes under starry digital constellation network" loading="lazy">
       <div class="footer-overlay"></div>
 
@@ -1276,7 +1138,7 @@
             <div class="footer-left">
               <div class="footer-left-top">
                 <a href="index.html#home" class="site-logo">
-                  <img loading="lazy" src="assets/images/logo/hesten logo.png" alt="Hesten Solutions" class="logomark">
+                  <img loading="lazy" src="assets/img/brand/hesten-logo.png" alt="Hesten Solutions" class="logomark">
                   <span>Hesten Solutions</span>
                 </a>
                 <p class="footer-text-block">Web, app and digital marketing services for businesses across the United
@@ -1285,25 +1147,25 @@
               <div class="footer-social-wrap">
                 <div class="follow-us-on-text">Follow us on:</div>
                 <div class="footer-social-media-links">
-                  <a href="https://www.facebook.com" target="_blank" rel="noopener" class="footer-social-media-link"
-                    aria-label="Facebook">
-                    <img loading="lazy" src="assets/images/footer/facebook.svg" alt="Facebook">
+                  <a href="https://www.facebook.com/hestensolutions/" target="_blank" rel="noopener"
+                    class="footer-social-media-link" aria-label="Facebook">
+                    <img loading="lazy" src="assets/img/footer/facebook.svg" alt="Facebook">
                   </a>
-                  <a href="https://www.instagram.com" target="_blank" rel="noopener" class="footer-social-media-link"
-                    aria-label="Instagram">
-                    <img loading="lazy" src="assets/images/footer/instagram.svg" alt="Instagram">
+                  <a href="https://www.instagram.com/hestensolutions/" target="_blank" rel="noopener"
+                    class="footer-social-media-link" aria-label="Instagram">
+                    <img loading="lazy" src="assets/img/footer/instagram.svg" alt="Instagram">
                   </a>
                   <a href="https://www.x.com" target="_blank" rel="noopener" class="footer-social-media-link"
                     aria-label="X">
-                    <img loading="lazy" src="assets/images/footer/twitter.svg" alt="Twitter / X">
+                    <img loading="lazy" src="assets/img/footer/twitter.svg" alt="Twitter / X">
                   </a>
-                  <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="footer-social-media-link"
-                    aria-label="LinkedIn">
-                    <img loading="lazy" src="assets/images/footer/linkedin.svg" alt="LinkedIn">
+                  <a href="https://www.linkedin.com/company/hesten-solutions-pvt-ltd/" target="_blank" rel="noopener"
+                    class="footer-social-media-link" aria-label="LinkedIn">
+                    <img loading="lazy" src="assets/img/footer/linkedin.svg" alt="LinkedIn">
                   </a>
                   <a href="https://www.behance.com" target="_blank" rel="noopener" class="footer-social-media-link"
                     aria-label="Behance">
-                    <img loading="lazy" src="assets/images/footer/behance.svg" alt="Behance">
+                    <img loading="lazy" src="assets/img/footer/behance.svg" alt="Behance">
                   </a>
                 </div>
               </div>
@@ -1324,7 +1186,7 @@
                 <a href="about.html" class="nav-link-block in-footer">About</a>
                 <a href="service.html" class="nav-link-block in-footer">All Services</a>
                 <a href="#faq" class="nav-link-block in-footer">FAQ</a>
-                <a href="#contact" class="nav-link-block in-footer">Contact</a>
+                <a href="contact.html" class="nav-link-block in-footer">Contact</a>
               </div>
               <div class="footer-menu-column footer-contact-column">
                 <div class="footer-column-label">Contact</div>
@@ -1334,177 +1196,23 @@
                   class="nav-link-block in-footer">sales@hestensolutions.com</a>
                 <span class="footer-info-text">[Add EIN / business registration no.]</span>
               </div>
-              <div class="cta-buttons footer-right-cta">
-                <a href="#contact" class="button cta-btn-blurred">
-                  <span class="button-texts">
-                    <span class="button-text-label one">Book Consultation</span>
-                    <span class="button-text-label two">Book Consultation</span>
-                  </span>
-                  <span class="button-icon-box">
-                    <span class="button-arrows">
-                      <img loading="lazy" src="assets/images/footer/arrow-right.svg" alt="Arrow" class="button-arrow">
-                    </span>
-                  </span>
-                </a>
-              </div>
             </div>
           </div>
 
           <div class="copyright-wrapper">
-            <div class="copyright-text">© 2026 Hesten Solutions. All rights reserved. Privacy Policy · Terms &amp;
-              Conditions. We do not guarantee specific search rankings, traffic or sales results. Outcomes depend on
-              your market,
-              budget and competition. All prices are quoted in writing before work begins.</div>
+            <div class="copyright-text">Copyright ©2026 All rights reserved | Hesten Solutions Pvt.Ltd.</div>
           </div>
         </div>
       </div>
     </div>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  <script src="assets/js/blog-slider.js?v=1.3"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.3.15/dist/lenis.min.js"></script>
-  <script>
-    if (window.Lenis && window.gsap && window.ScrollTrigger) {
-      const lenis = new Lenis({
-        duration: 1.2,
-        smoothWheel: true,
-        wheelMultiplier: 1
-      });
-      lenis.on("scroll", ScrollTrigger.update);
-      gsap.ticker.add((time) => {
-        lenis.raf(time * 1000);
-      });
-      gsap.ticker.lagSmoothing(0);
-    }
-
-    // Mobile Navigation & Dropdowns
-    const menuToggle = document.querySelector(".mobile-menu-toggle");
-    const mainNav = document.getElementById("mainNav");
-    if (menuToggle && mainNav) {
-      menuToggle.addEventListener("click", () => {
-        const open = mainNav.classList.toggle("show");
-        menuToggle.setAttribute("aria-expanded", String(open));
-      });
-    }
-
-    const servicesDropdown = document.querySelector(".nav-dropdown");
-    const servicesToggle = document.querySelector(".service-dropdown-toggle");
-    if (servicesDropdown && servicesToggle) {
-      const dropdownChevron = servicesToggle.querySelector(".service-dropdown-chevron");
-      if (dropdownChevron) {
-        dropdownChevron.addEventListener("click", (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          const open = servicesDropdown.classList.toggle("is-open");
-          servicesToggle.setAttribute("aria-expanded", String(open));
-        });
-      }
-
-      servicesDropdown.querySelectorAll(".service-dropdown a").forEach((link) => {
-        link.addEventListener("click", () => {
-          servicesDropdown.classList.remove("is-open");
-          servicesToggle.setAttribute("aria-expanded", "false");
-          if (window.matchMedia("(max-width: 991.98px)").matches && mainNav) {
-            mainNav.classList.remove("show");
-            menuToggle.setAttribute("aria-expanded", "false");
-          }
-        });
-      });
-
-      document.addEventListener("click", (event) => {
-        if (!servicesDropdown.contains(event.target)) {
-          servicesDropdown.classList.remove("is-open");
-          servicesToggle.setAttribute("aria-expanded", "false");
-        }
-      });
-    }
-
-    // GSAP Scroll Animations
-    if (window.gsap && window.ScrollTrigger && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      gsap.registerPlugin(ScrollTrigger);
-
-      gsap.fromTo(".footer-bg-image",
-        { yPercent: -10 },
-        {
-          yPercent: 10,
-          ease: "none",
-          scrollTrigger: {
-            trigger: ".footer-visual",
-            start: "top bottom",
-            end: "bottom top",
-            scrub: true
-          }
-        }
-      );
-
-      gsap.from(".dm-overview-visual", {
-        y: 34,
-        scale: 0.96,
-        duration: 0.85,
-        ease: "power3.out",
-        clearProps: "transform",
-        scrollTrigger: {
-          trigger: ".dm-overview-visual",
-          start: "top 86%",
-          once: true
-        }
-      });
-
-      gsap.fromTo(".dm-diagram-img",
-        { scale: 1.12, yPercent: -6 },
-        {
-          scale: 1.12,
-          yPercent: 6,
-          ease: "none",
-          scrollTrigger: {
-            trigger: ".dm-diagram-card",
-            start: "top bottom",
-            end: "bottom top",
-            scrub: true
-          }
-        }
-      );
-
-      document.querySelectorAll(".usm-flip-card").forEach((card) => {
-        card.addEventListener("click", (e) => {
-          if (e.target.closest("a")) return;
-          card.classList.toggle("is-flipped");
-        });
-      });
-    }
-
-    // Interactive Switcher (#other-services)
-    document.querySelectorAll(".dm-diff-stage-grid").forEach((stage) => {
-      const triggers = stage.querySelectorAll("[data-diff-tab]");
-      const panes = stage.querySelectorAll(".dm-diff-pane");
-      const tabs = stage.querySelectorAll(".dm-diff-tab");
-      const dots = stage.querySelectorAll(".dm-pane-dot");
-      if (!triggers.length || !panes.length) return;
-
-      const activate = (idx) => {
-        tabs.forEach((t, i) => {
-          const active = i === idx;
-          t.classList.toggle("is-active", active);
-          t.setAttribute("aria-selected", String(active));
-        });
-        dots.forEach((d, i) => d.classList.toggle("is-active", i === idx));
-        panes.forEach((p, i) => {
-          const active = i === idx;
-          p.hidden = !active;
-          p.classList.toggle("is-active", active);
-        });
-      };
-
-      triggers.forEach((btn) => {
-        btn.addEventListener("click", () => activate(Number(btn.dataset.diffTab)));
-      });
-    });
-  </script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/main.js?v=1.2"></script>
+  <script type="module" src="assets/js/app.js?v=1.8"></script>
 </body>
 
 </html>

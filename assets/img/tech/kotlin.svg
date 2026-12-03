@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 36" width="116" height="36" role="img" aria-label="Kotlin">
+  <g transform="translate(4, 6)">
+    <polygon points="0,0 24,0 12,12 24,24 0,24" fill="#7F52FF"/>
+    <polygon points="0,0 13,0 0,13" fill="#E44857"/>
+    <polygon points="12,12 24,24 0,24" fill="#C711E1" opacity="0.65"/>
+  </g>
+  <text x="36" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Kotlin</text>
+</svg>

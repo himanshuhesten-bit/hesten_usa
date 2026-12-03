@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 36" width="120" height="36" role="img" aria-label="Flutter">
+  <g transform="translate(4, 5)">
+    <polygon points="14,0 24,0 10,14 5,9" fill="#54C5F8"/>
+    <polygon points="14,12 24,12 16,20 11,15" fill="#54C5F8"/>
+    <polygon points="11,15 16,20 24,26 14,26 8,18" fill="#01579B"/>
+    <polygon points="11,15 16,20 13.5,22.5 8.5,17.5" fill="#29B6F6"/>
+  </g>
+  <text x="35" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Flutter</text>
+</svg>

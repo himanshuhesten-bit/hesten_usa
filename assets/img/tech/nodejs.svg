@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 36" width="122" height="36" role="img" aria-label="Node.js">
+  <g transform="translate(3, 4)">
+    <polygon points="14,1 26,8 26,21 14,28 2,21 2,8" fill="#339933"/>
+    <text x="7.2" y="18.5" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#ffffff">JS</text>
+  </g>
+  <text x="36" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Node.js</text>
+</svg>

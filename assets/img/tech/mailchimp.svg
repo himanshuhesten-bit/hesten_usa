@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 36" width="144" height="36" role="img" aria-label="Mailchimp">
+  <g transform="translate(3, 4)">
+    <circle cx="14" cy="14" r="13.5" fill="#FFE01B"/>
+    <path d="M7.5 11.5h13a1.5 1.5 0 0 1 1.5 1.5v7a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 6 20v-7a1.5 1.5 0 0 1 1.5-1.5Z" fill="#0f172a"/>
+    <path d="m7 12.5 7 5 7-5" fill="none" stroke="#FFE01B" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <text x="36" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Mailchimp</text>
+</svg>

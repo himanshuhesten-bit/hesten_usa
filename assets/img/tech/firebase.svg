@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 138 36" width="138" height="36" role="img" aria-label="Firebase">
+  <g transform="translate(5, 4)">
+    <path d="M4.5 22 7.5 3.5c.2-.9 1.4-1.1 1.8-.3l3 5.7 4-7.5c.4-.8 1.5-.8 1.9 0L22 22l-8.4 4.8a2 2 0 0 1-2 0L4.5 22Z" fill="#FFA000"/>
+    <path d="M4.5 22 12.3 8.9l9.7 13.1-8.4 4.8a2 2 0 0 1-2 0L4.5 22Z" fill="#FFCA28"/>
+  </g>
+  <text x="34" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Firebase</text>
+</svg>
