@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 36" width="120" height="36" role="img" aria-label="Framer">
+  <g transform="translate(4, 4)">
+    <path d="M0 0h20v9.5H10L0 0Z" fill="#00AAFF"/>
+    <path d="M0 9.5h10l10 9.5H0V9.5Z" fill="#0055FF"/>
+    <path d="M0 19h10v9.5L0 19Z" fill="#0033CC"/>
+  </g>
+  <text x="32" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Framer</text>
+</svg>

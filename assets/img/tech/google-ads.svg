@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 36" width="146" height="36" role="img" aria-label="Google Ads">
+  <g transform="translate(3, 4)">
+    <path d="M9.6 2.8a3.2 3.2 0 0 1 5.5 3.2L8.4 17.6a3.2 3.2 0 1 1-5.5-3.2L9.6 2.8Z" fill="#FBBC04"/>
+    <path d="M19.8 18.8a3.2 3.2 0 0 1-5.5 3.2L7.6 10.4a3.2 3.2 0 0 1 5.5-3.2l6.7 11.6Z" fill="#4285F4"/>
+    <circle cx="5.6" cy="20.4" r="3.4" fill="#34A853"/>
+  </g>
+  <text x="33" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Google Ads</text>
+</svg>

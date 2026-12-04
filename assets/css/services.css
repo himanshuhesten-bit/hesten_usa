@@ -598,21 +598,21 @@
 }
 
 .service-statement-wrap {
-  max-width: 960px;
+  max-width: 820px;
   margin: 0 auto;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
 }
 
 .service-statement-text {
-  font-size: clamp(20px, 2.1vw, 27px);
-  line-height: 1.45;
+  font-size: clamp(15.5px, 1.4vw, 19px);
+  line-height: 1.65;
   font-weight: 500;
-  color: #0f172a;
-  letter-spacing: -0.015em;
+  color: #334770;
+  letter-spacing: -0.01em;
   margin: 0;
 }
 
@@ -672,27 +672,27 @@
 
 .service-stack-card:nth-child(2) {
   z-index: 2;
-  top: 110px;
+  top: 118px;
 }
 
 .service-stack-card:nth-child(3) {
   z-index: 3;
-  top: 124px;
+  top: 140px;
 }
 
 .service-stack-card:nth-child(4) {
   z-index: 4;
-  top: 138px;
+  top: 162px;
 }
 
 .service-stack-card:nth-child(5) {
   z-index: 5;
-  top: 152px;
+  top: 184px;
 }
 
 .service-stack-card:nth-child(6) {
   z-index: 6;
-  top: 166px;
+  top: 206px;
 }
 
 .service-stack-media {
@@ -984,7 +984,7 @@
 }
 
 .service-step-heading {
-  font-size: 15.5px;
+  font-size: 17.5px;
   font-weight: 700;
   color: #0f172a;
   margin: 0;

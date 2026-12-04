@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 36" width="118" height="36" role="img" aria-label="Sketch">
+  <g transform="translate(2, 5)">
+    <polygon points="14,1 28,10 14,26 0,10" fill="#FDB300"/>
+    <polygon points="0,10 14,26 6,10" fill="#EA6C00"/>
+    <polygon points="28,10 14,26 22,10" fill="#EA6C00"/>
+    <polygon points="6,10 22,10 14,26" fill="#FDAD00"/>
+    <polygon points="14,1 6,10 22,10" fill="#FDD231"/>
+    <polygon points="14,1 6,10 0,10 5,2" fill="#FEEEB7"/>
+    <polygon points="14,1 22,10 28,10 23,2" fill="#FEEEB7"/>
+  </g>
+  <text x="36" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Sketch</text>
+</svg>

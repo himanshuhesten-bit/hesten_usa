@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 36" width="148" height="36" role="img" aria-label="WordPress">
+  <g transform="translate(3, 4)">
+    <circle cx="14" cy="14" r="13.5" fill="#21759B"/>
+    <circle cx="14" cy="14" r="11.2" fill="none" stroke="#ffffff" stroke-width="1.3" opacity="0.9"/>
+    <path d="M4.2 14c0 3.7 2.1 7 5.2 8.6L5.1 10.6A9.7 9.7 0 0 0 4.2 14Zm16.5-.5c0-1.2-.4-2.1-.8-2.8-.5-.8-1-1.5-1-2.3 0-.9.7-1.7 1.6-1.7h.1A9.8 9.8 0 0 0 14 4.2c-3.5 0-6.5 1.8-8.2 4.5h.7c1.1 0 2.8-.1 2.8-.1.6 0 .6.8.1.9 0 0-.6.1-1.2.1l3.8 11.4 2.3-6.9-1.6-4.5c-.6 0-1.1-.1-1.1-.1-.6 0-.5-.9.1-.9 0 0 1.7.1 2.7.1 1.1 0 2.8-.1 2.8-.1.6 0 .6.8.1.9 0 0-.6.1-1.2.1l3.8 11.3 1-3.5c.5-1.5.9-2.6.9-3.5Zm-6.5 1.4-3.1 9a9.8 9.8 0 0 0 6-.2l-.1-.2-2.8-8.6Zm8.5-5.6v.8c0 .8-.1 1.7-.6 2.9l-2.3 6.7a9.8 9.8 0 0 0 2.9-10.4Z" fill="#ffffff"/>
+  </g>
+  <text x="36" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">WordPress</text>
+</svg>

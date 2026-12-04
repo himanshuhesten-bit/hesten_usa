@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 36" width="144" height="36" role="img" aria-label="Terraform">
+  <g transform="translate(4, 4)">
+    <polygon points="2,2 10,6.5 10,15.5 2,11" fill="#7B42BC"/>
+    <polygon points="11.5,7 19.5,11.5 19.5,20.5 11.5,16" fill="#7B42BC"/>
+    <polygon points="11.5,17.5 19.5,22 19.5,31 11.5,26.5" fill="#7B42BC"/>
+    <polygon points="21,11.5 29,7 29,16 21,20.5" fill="#5C4EE5"/>
+  </g>
+  <text x="38" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Terraform</text>
+</svg>

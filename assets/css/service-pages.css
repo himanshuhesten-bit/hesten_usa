@@ -1474,7 +1474,7 @@
 }
 
 .sp-process-card h3 {
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 700;
   color: #0f172a;
   margin: 0;
@@ -2136,7 +2136,7 @@
 
 .dm-overview-check-item h3 {
   font-family: var(--display, var(--tg-heading-font-family, "Urbanist", sans-serif));
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 700;
   color: #0b192c;
   margin: 0 0 4px 0;
@@ -2229,6 +2229,16 @@
 
 .dm-glance-header .section-name-wrap {
   justify-content: flex-start;
+}
+
+.dm-glance-title {
+  font-family: var(--display, var(--tg-heading-font-family, "Urbanist", sans-serif));
+  font-size: var(--heading-section);
+  font-weight: var(--tg-heading-font-weight, 700);
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: #0b192c;
+  margin: 10px 0 0;
 }
 
 .dm-glance-table {
@@ -2474,6 +2484,52 @@
   font-size: 15px;
   font-weight: 700;
   white-space: nowrap;
+}
+
+.dm-marquee-logo {
+  height: 35px;
+  width: auto;
+  max-width: 175px;
+  object-fit: contain;
+  display: block;
+  opacity: 0.74;
+  transition: opacity 0.25s ease, transform 0.25s ease, filter 0.25s ease;
+}
+
+.dm-marquee-viewport:has(.dm-marquee-logo:hover) .dm-marquee-logo:not(:hover) {
+  opacity: 0.45;
+}
+
+.dm-marquee-logo:hover {
+  opacity: 1;
+  transform: scale(1.07);
+  filter: drop-shadow(0 0 8px rgba(37, 99, 235, 0.28)) drop-shadow(0 2px 6px rgba(15, 23, 42, 0.16));
+}
+
+.dm-marquee-cap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dm-marquee-cap-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: rgba(133, 26, 28, 0.08);
+  border: 1px solid rgba(133, 26, 28, 0.16);
+  color: #851a1c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13.5px;
+  flex-shrink: 0;
+}
+
+.dm-marquee-cap-icon svg {
+  width: 15px;
+  height: 15px;
+  display: block;
 }
 
 @keyframes dmMarqueeScroll {
@@ -2999,7 +3055,7 @@
 
 .usm-step-card h3 {
   font-family: var(--display, var(--tg-heading-font-family, "Urbanist", sans-serif));
-  font-size: 18px;
+  font-size: var(--heading-card);
   font-weight: 700;
   color: #0b192c;
   margin: 0;
@@ -4289,5 +4345,241 @@
 
 .sp-process-section.sp-bg-slate {
   background: #f8fafc;
+}
+
+/* ==========================================================================
+   Shared Service Detail Breadcrumb Split Impact Hero
+   ========================================================================== */
+.sp-impact-hero {
+  position: relative;
+  min-height: 510px;
+  background: #070b14;
+  overflow: hidden;
+  padding: 112px 0 68px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.sp-impact-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.sp-impact-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 34%;
+  display: block;
+}
+
+.sp-impact-darkfilm {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(6, 9, 17, 1) 0%, rgba(6, 9, 17, 0.96) 43%, rgba(6, 9, 17, 0.78) 54%, rgba(6, 9, 17, 0.34) 68%, rgba(6, 9, 17, 0.2) 100%),
+    linear-gradient(180deg, rgba(6, 9, 17, 0.14) 0%, rgba(6, 9, 17, 0) 45%, rgba(6, 9, 17, 0.24) 100%);
+  pointer-events: none;
+}
+
+.sp-impact-container {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  max-width: 1340px;
+  margin: 0 auto;
+}
+
+.sp-impact-content {
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.sp-impact-pill {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 6px 16px;
+  background: rgba(255, 255, 255, 0.1);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 100px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.sp-impact-pill .pill-dash {
+  width: 14px;
+  height: 2px;
+  background: #e5484d;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.sp-impact-pill .impact-bc-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.sp-impact-pill .impact-bc-link:hover {
+  color: #ffffff;
+}
+
+.sp-impact-pill .impact-bc-sep {
+  color: rgba(255, 255, 255, 0.48);
+  flex-shrink: 0;
+}
+
+.sp-impact-pill .impact-bc-current {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.sp-impact-title {
+  font-family: var(--display, var(--tg-heading-font-family, "Urbanist", sans-serif)) !important;
+  font-size: var(--heading-hero) !important;
+  line-height: 1.12 !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  letter-spacing: -0.025em !important;
+  margin: 0 0 18px 0 !important;
+  text-shadow: 0 4px 28px rgba(0, 0, 0, 0.45);
+}
+
+.sp-impact-title .impact-word {
+  position: relative;
+  display: inline-block;
+  color: #e5484d;
+}
+
+.sp-impact-title .impact-underline {
+  position: absolute;
+  left: -2px;
+  right: -2px;
+  bottom: -10px;
+  width: calc(100% + 4px);
+  height: 14px;
+  pointer-events: none;
+}
+
+.sp-impact-desc {
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.88);
+  margin: 0;
+  max-width: 580px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.38);
+}
+
+.sp-impact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.sp-impact-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 6px 6px 20px;
+  background: #851a1c;
+  color: #ffffff;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 10px 26px rgba(133, 26, 28, 0.36);
+  transition: background-color 0.22s ease, transform 0.22s ease;
+}
+
+.sp-impact-btn-primary:hover {
+  background: #9f2023;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.sp-impact-btn-primary .sp-impact-btn-arrow {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.sp-impact-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  transition: background-color 0.22s ease, border-color 0.22s ease, transform 0.22s ease;
+}
+
+.sp-impact-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.5);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.sp-impact-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+}
+
+.sp-impact-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.sp-impact-chip i {
+  color: #34d399;
+  font-size: 14px;
+}
+
+@media (max-width: 991.98px) {
+  .sp-impact-hero {
+    min-height: auto;
+    padding: 112px 0 56px;
+  }
+
+  .sp-impact-bg-img {
+    object-position: 68% 30%;
+  }
+
+  .sp-impact-darkfilm {
+    background: rgba(6, 9, 17, 0.78);
+  }
 }
 

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 126 36" width="126" height="36" role="img" aria-label="Android">
+  <g transform="translate(3, 6)">
+    <line x1="8.5" y1="2" x2="10.8" y2="5.6" stroke="#3DDC84" stroke-width="2" stroke-linecap="round"/>
+    <line x1="21.5" y1="2" x2="19.2" y2="5.6" stroke="#3DDC84" stroke-width="2" stroke-linecap="round"/>
+    <path d="M5 17a10 10 0 0 1 20 0H5Z" fill="#3DDC84"/>
+    <circle cx="10.8" cy="12.5" r="1.4" fill="#ffffff"/>
+    <circle cx="19.2" cy="12.5" r="1.4" fill="#ffffff"/>
+  </g>
+  <text x="34" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Android</text>
+</svg>

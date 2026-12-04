@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 36" width="128" height="36" role="img" aria-label="HubSpot">
+  <g transform="translate(4, 4)">
+    <circle cx="14" cy="14" r="5" fill="none" stroke="#FF7A59" stroke-width="3"/>
+    <circle cx="14" cy="3.5" r="2.5" fill="#FF7A59"/>
+    <circle cx="23.5" cy="19.5" r="2.5" fill="#FF7A59"/>
+    <circle cx="4.5" cy="19.5" r="2.5" fill="#FF7A59"/>
+    <line x1="14" y1="6" x2="14" y2="9" stroke="#FF7A59" stroke-width="2.4"/>
+    <line x1="21.5" y1="18.3" x2="18.4" y2="16.5" stroke="#FF7A59" stroke-width="2.4"/>
+    <line x1="6.5" y1="18.3" x2="9.6" y2="16.5" stroke="#FF7A59" stroke-width="2.4"/>
+  </g>
+  <text x="34" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">HubSpot</text>
+</svg>

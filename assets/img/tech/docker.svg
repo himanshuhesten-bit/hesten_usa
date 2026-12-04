@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 36" width="124" height="36" role="img" aria-label="Docker">
+  <g transform="translate(3, 7)">
+    <rect x="6" y="6" width="4" height="4" rx="0.6" fill="#2496ED"/>
+    <rect x="11" y="6" width="4" height="4" rx="0.6" fill="#2496ED"/>
+    <rect x="16" y="6" width="4" height="4" rx="0.6" fill="#2496ED"/>
+    <rect x="11" y="1" width="4" height="4" rx="0.6" fill="#2496ED"/>
+    <path d="M2 12h23c-.5 5.2-4.6 9-10.5 9C7.8 21 3.4 17.6 2 12Z" fill="#2496ED"/>
+  </g>
+  <text x="34" y="24" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#0f172a">Docker</text>
+</svg>
